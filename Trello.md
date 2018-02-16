@@ -1,0 +1,1 @@
+[Trello](https://trello.com/b/S3qnXuJF/tarkvaratehnika-k%C3%BClmik)
