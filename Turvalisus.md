@@ -1,3 +1,3 @@
 Meil ei ole SQL injectioni ohtu.
-Kuna meil pole veel loodud kasutajaliidest, siis ei ole meil seda probleemi, et üks kasutaja pääseks teise andmetele ligi.
+Kuna meil pole võimalik ennast kasutajaks registreerida, siis ei ole meil seda probleemi, et üks kasutaja pääseks teise andmetele ligi.
 Kuna meie rakenduses ei kasutata pilte, siis ei ole ka seda ohtu, et teine kasutaja neid näeks. Õnneks meie kasutaja andmed - külmiku sisu - ei ole nii salajane. Seega kui keegi teine peaks seda nägema, siis ei juhtu midagi. Ja me ei leia ka põhjust, miks kedagi peaks huvitama teise inimese külmiku sisu.
