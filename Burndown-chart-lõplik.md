@@ -1,0 +1,1 @@
+Võimalik vaadata siit: https://docs.google.com/document/d/1bHwND6rGffRmYKcyk7RgDLf28dVf31CRIERhGAm8PGQ/edit?usp=sharing
